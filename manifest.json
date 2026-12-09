@@ -1,0 +1,24 @@
+{
+  "short_name": "ControlHoras",
+  "name": "Control de Horas PWA",
+  "description": "Aplicación para el registro y control de horas de trabajo.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1e1e24",
+  "theme_color": "#007bff",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
